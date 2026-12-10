@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=64"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,7 +8,28 @@ version = "0.1.0"
 description = "A framework for DAP debuggers built on sys.monitoring, for multi-threaded and single-threaded (WASM) runtimes"
 readme = "README.md"
 requires-python = ">=3.12"
-license = { text = "BSD-3-Clause" }
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [{ name = "QuantStack dev team" }]
+maintainers = [{ name = "QuantStack dev team" }]
+keywords = ["debugger", "dap", "debug-adapter-protocol", "sys.monitoring", "wasm", "jupyter"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Topic :: Software Development :: Debuggers",
+]
+
+[project.urls]
+Homepage = "https://github.com/QuantStack/swatter"
+Issues = "https://github.com/QuantStack/swatter/issues"
 
 [tool.setuptools]
 packages = ["swatter"]
